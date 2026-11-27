@@ -68,6 +68,7 @@ export const projects: Project[] = [
         image: "/projects/perception-stack.jpg",
         links: {
             github: "https://github.com/Outsideorbit29/aiml04-perception",
+            video: "/videos/driving-perception-demo.mp4",
         },
         details: {
             role: "AI/ML Engineer (Nexvia internship capstone)",
