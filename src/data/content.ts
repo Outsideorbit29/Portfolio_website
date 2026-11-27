@@ -44,6 +44,39 @@ export interface Project {
 export const projects: Project[] = [
     {
         id: "01",
+        title: "Fraud Detection Platform",
+        description: "Real-time card fraud detection. It scores each transaction in a few milliseconds by blending an XGBoost model with a graph neural network, links clients who share devices into fraud rings, and gives analysts a live dashboard to confirm or dismiss alerts.",
+        year: "2026",
+        tech: ["Python", "XGBoost", "PyTorch Geometric", "Kafka", "Feast", "FastAPI", "Streamlit", "Kubernetes"],
+        image: "/projects/fraud-detection.png",
+        links: {
+            demo: "https://aiml01-fraud-dashboard.streamlit.app",
+            github: "https://github.com/Outsideorbit29/aiml04-perception/tree/AIML-01",
+        },
+        details: {
+            role: "AI/ML Engineer (Nexvia internship capstone)",
+            context: "Built on 590,540 real labelled card transactions (IEEE-CIS), where only 3.5% are fraud, with alerts capped so at most 1% of honest payments get flagged.",
+            outcome: "Catches about half of all fraud at that 1% budget (PR-AUC 0.525 vs 0.357 for a baseline), scores a transaction in 3.8 ms, and handles 242 transactions a second on a laptop, with drift monitoring and an automatic retrain trigger.",
+        },
+    },
+    {
+        id: "02",
+        title: "Driving Perception Stack",
+        description: "Camera-only perception for a self-driving car. It detects and tracks vehicles, people and traffic lights, finds the ego lane, estimates distance and time to collision, and drives a car in the CARLA simulator that slows down and brakes for obstacles.",
+        year: "2026",
+        tech: ["Python", "YOLO11", "ByteTrack", "OpenCV", "MiDaS", "TensorRT", "ROS2", "CARLA"],
+        image: "/projects/perception-stack.jpg",
+        links: {
+            github: "https://github.com/Outsideorbit29/aiml04-perception",
+        },
+        details: {
+            role: "AI/ML Engineer (Nexvia internship capstone)",
+            context: "One perception package runs on dataset videos for evaluation and live in the CARLA simulator through ROS2, with models exported to TensorRT so it keeps up in real time.",
+            outcome: "The car stopped with no collision in all 4 test scenarios (stopped car, cut-in, pedestrian, night rain). Detection mAP@0.5 is 0.553 on BDD100K, and TensorRT runs the models 2.7x to 4.3x faster.",
+        },
+    },
+    {
+        id: "03",
         title: "Wind Forecast Desk",
         description: "Decision tool for a UK utility's day-ahead power buying team. It shows the latest Elexon wind forecast that was actually available at the auction cutoff, turns it into a bias-corrected plan with low-wind cover, and scores every forecast against metered wind output for January 2026.",
         year: "2026",
@@ -66,7 +99,7 @@ export const projects: Project[] = [
         ],
     },
     {
-        id: "02",
+        id: "04",
         title: "Alex",
         description: "Personal AI voice assistant for Windows. It opens apps, files and sites when you ask in English, Hindi or a mix, builds a ranked daily brief from Gmail and Calendar, and reads Chrome tabs and WhatsApp Web through its own extension.",
         year: "2026",
@@ -82,7 +115,7 @@ export const projects: Project[] = [
         },
     },
     {
-        id: "03",
+        id: "05",
         title: "Hardwon",
         description: "AI trading journal that syncs with your broker account, so there is no manual trade logging. It reviews every trade, spots recurring mistakes and habits across sessions, and suggests what to fix.",
         year: "2025",
@@ -98,7 +131,7 @@ export const projects: Project[] = [
         },
     },
     {
-        id: "04",
+        id: "06",
         title: "BullAI",
         description: "Generates equity research report PDFs from company financial documents. Upload a PDF, CSV or TXT file and AI extracts the key data into a report with tables, charts and written analysis.",
         year: "2026",
@@ -115,7 +148,7 @@ export const projects: Project[] = [
         },
     },
     {
-        id: "05",
+        id: "07",
         title: "CartShare",
         description: "Collaborative shopping cart for dorm rooms, office teams and travel groups. Create a room, share its code, and add items to one cart with an activity log and printable receipt.",
         year: "2026",
@@ -132,7 +165,7 @@ export const projects: Project[] = [
         },
     },
     {
-        id: "06",
+        id: "08",
         title: "Trading Hand",
         description: "AI-powered algorithmic trading platform for real-time multi-asset portfolio tracking, with an ML-based trade journal that surfaces profitable patterns and recurring mistakes.",
         year: "2024",
@@ -145,7 +178,7 @@ export const projects: Project[] = [
         },
     },
     {
-        id: "07",
+        id: "09",
         title: "Dhruv Tara",
         description: "AI-powered EdTech platform with lecture transcription, NLP-based summarization, structured note generation and context-aware AI Q&A.",
         year: "2024",

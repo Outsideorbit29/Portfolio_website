@@ -9,7 +9,7 @@ import { projectSlug, projects, type Project } from "@/data/content";
 export default function ProjectsContent() {
     return (
         <div className="w-full">
-            <PageHeader script="work" title="Things I've built" italic="Seven projects, from wind forecasting to classroom AI" />
+            <PageHeader script="work" title="Things I've built" italic="Nine projects, from fraud detection to classroom AI" />
 
             <div className="bg-sheet">
                 <TornEdge flip />
